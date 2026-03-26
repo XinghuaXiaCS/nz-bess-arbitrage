@@ -1,0 +1,67 @@
+# ============================================================
+# .gitignore — NZ BESS Arbitrage project
+# ============================================================
+
+# ── Data (never commit raw or processed data) ─────────────
+data/
+!data/.gitkeep
+outputs/
+!outputs/.gitkeep
+
+# ── Trained model checkpoints ────────────────────────────
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+checkpoints/
+lightning_logs/
+mlruns/
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# ── Virtual environments ──────────────────────────────────
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# ── Jupyter ───────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── IDEs ──────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Logs & temp files ─────────────────────────────────────
+*.log
+*.tmp
+*.temp
+*.bak
+
+# ── Large CSV / Parquet outputs ───────────────────────────
+*.parquet
+# Keep small example CSVs if present (prefix with sample_)
+# sample_*.csv is allowed
+
+# ── Environment variables ─────────────────────────────────
+.env
+.env.*
+secrets.yaml

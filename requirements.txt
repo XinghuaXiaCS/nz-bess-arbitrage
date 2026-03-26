@@ -1,0 +1,45 @@
+# ============================================================
+# Battery Energy Storage Arbitrage — NZ Electricity Market
+# Python dependencies
+# ============================================================
+
+# ── Core scientific stack ─────────────────────────────────
+numpy>=1.24,<2.0
+pandas>=2.0
+scipy>=1.11
+
+# ── Machine learning ──────────────────────────────────────
+scikit-learn>=1.3
+xgboost>=2.0
+
+# ── Deep learning ─────────────────────────────────────────
+torch>=2.0
+torchvision>=0.15          # optional, used by some utilities
+
+# ── Temporal Fusion Transformer ───────────────────────────
+# pytorch-forecasting requires a compatible lightning version
+pytorch-forecasting>=1.0
+lightning>=2.1             # pytorch-lightning successor
+tensorboard>=2.14          # TFT training monitoring
+
+# ── HTTP / data download ──────────────────────────────────
+requests>=2.31
+urllib3>=2.0
+
+# ── Visualisation ─────────────────────────────────────────
+matplotlib>=3.7
+seaborn>=0.13
+
+# ── Utilities ─────────────────────────────────────────────
+tqdm>=4.66
+python-dateutil>=2.8
+pytz>=2023.3
+pathlib2>=2.3.7            # backport (Python 3.9 already has pathlib)
+
+# ── Optional: GPU acceleration for XGBoost ────────────────
+# Uncomment if you have a CUDA-capable GPU:
+# xgboost[gpu]>=2.0
+
+# ── Optional: notebook / exploration ──────────────────────
+# jupyter>=1.0
+# ipywidgets>=8.0
